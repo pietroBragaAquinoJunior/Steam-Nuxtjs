@@ -1,5 +1,12 @@
 <template>
-  <h1 class="text-3xl font-bold underline bg-sky-50">
-    Hello world!
-  </h1>
+    <div>
+        <div class="h-15 bg-[#171a21]">
+            <div>
+                <Icon name="uil:github" style="color: white" size="75px" />
+            </div>
+        </div>
+        <div class="h-8 bg-[#1d2531]">
+
+        </div>
+    </div>
 </template>
