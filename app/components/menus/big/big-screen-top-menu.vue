@@ -1,10 +1,9 @@
 <script setup lang="ts">
 import SteamLogo from '~/components/steam-logo.vue';
 import BigScreenMenuNavbarButton from './big-screen-menu-navbar-button.vue';
-
-
-
-
+import GreenButton from '~/components/buttons/green-button.vue';
+import TextButton from '~/components/buttons/text-button.vue';
+import TextButtonWithRightIcon from '~/components/buttons/text-button-with-right-icon.vue';
 </script>
 
 <template>

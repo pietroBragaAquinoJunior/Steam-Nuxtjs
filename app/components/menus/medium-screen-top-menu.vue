@@ -1,8 +1,5 @@
 <script setup lang="ts">
 import SteamLogo from '../steam-logo.vue';
-
-
-
 </script>
 
 <template>
