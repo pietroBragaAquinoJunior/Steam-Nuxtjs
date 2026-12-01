@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useWindowSize } from '@vueuse/core'
-import BigScreenTopMenu from '~/components/menus/big-screen-top-menu.vue';
+import BigScreenTopMenu from '~/components/menus/big/big-screen-top-menu.vue';
 import MediumScreenTopMenu from '~/components/menus/medium-screen-top-menu.vue';
 import SmallScreenTopMenu from '~/components/menus/small-screen-top-menu.vue';
 const { width } = useWindowSize()
