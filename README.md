@@ -2,6 +2,10 @@
 
 Recreating Steam Main Page using Nuxtjs.
 
+# Why I built this?
+
+This is a very good exercise for my TailwindCSS skills. I have to create many components for different sizes of screens.
+
 ## Setup
 
 Make sure to install dependencies:
