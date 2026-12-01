@@ -1,6 +1,6 @@
 # Steam with Nuxtjs.
 
-Recreating Steam Website using Nuxtjs.
+Recreating Steam Main Page using Nuxtjs.
 
 ## Setup
 
