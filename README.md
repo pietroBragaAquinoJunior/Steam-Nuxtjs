@@ -1,12 +1,12 @@
-# Steam with Nuxtjs.
+### What is the goal?
 
-Recreating Steam Main Page using Nuxtjs.
+Recreate the Steam Website Homepage.
 
-# Why I built this?
+### Why I built this?
 
-This is a very good exercise for my TailwindCSS skills. I have to create many components for different sizes of screens.
+This is a very good exercise for my TailwindCSS skills. I had to create many components for different screen sizes.
 
-## Setup
+### Setup
 
 Make sure to install dependencies:
 
@@ -24,7 +24,7 @@ yarn install
 bun install
 ```
 
-## Development Server
+### Development Server
 
 Start the development server on `http://localhost:3000`:
 
